@@ -1,0 +1,14 @@
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/obj/Debug/net9.0/algos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/obj/Debug/net9.0/algos.AssemblyInfoInputs.cache
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/obj/Debug/net9.0/algos.AssemblyInfo.cs
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/obj/Debug/net9.0/algos.csproj.CoreCompileInputs.cache
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/bin/Debug/net9.0/algos
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/bin/Debug/net9.0/algos.deps.json
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/bin/Debug/net9.0/algos.runtimeconfig.json
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/bin/Debug/net9.0/algos.dll
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/bin/Debug/net9.0/algos.pdb
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/obj/Debug/net9.0/algos.dll
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/obj/Debug/net9.0/refint/algos.dll
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/obj/Debug/net9.0/algos.pdb
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/obj/Debug/net9.0/algos.genruntimeconfig.cache
+/Users/joshuamitchell/Development/prep/Algorithms-DataStructures/obj/Debug/net9.0/ref/algos.dll
